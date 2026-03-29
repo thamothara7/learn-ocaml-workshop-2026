@@ -78,10 +78,10 @@ let float_four = 4.
    We will see other kinds of inline tests later, and some interesting patterns
    for using them. *)
 
-let int_average x y = failwith "For you to implement"
+let int_average x y = ( x + y )/2
 
 (* val float_average : float -> float -> float *)
-let float_average x y = failwith "For you to implement"
+let float_average x y = (x +. y)/.2.
 
 (* While OCaml supports polymorphic comparison, it is good practice to use
    equality and comparison functions specific to each type.
